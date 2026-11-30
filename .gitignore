@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+*.key
+*.pem
+*.secret
+*.log
+build-log.jsonl
+context/
+context-sessions/
+sessions/
+transcripts*/
